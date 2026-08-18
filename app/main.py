@@ -19,7 +19,7 @@ async def lifespan(app: FastAPI):
         yield
     finally:
         await app.state.redis.aclose()
-
+#main
 
 def create_app() -> FastAPI:
     app = FastAPI(title="Omnichannel Inventory Sync Engine", version="1.0.0", lifespan=lifespan)
